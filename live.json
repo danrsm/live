@@ -1,13 +1,6 @@
 {
   "v": 1,
-  "state": "locked",
-  "updated": "2026-11-29T15:04:48.542Z",
-  "kdf": {
-    "name": "PBKDF2",
-    "hash": "SHA-256",
-    "iterations": 250000,
-    "salt": "j7IqFPB9U8NMeypQ1zE0jA=="
-  },
-  "iv": "mVVuUS7CaGj0koY0",
-  "data": "MoAnb+W0hONtz822G/sj5B2Mv/uVvqphQLhjEK8c4LB9xlnSfjCdOHV+SPlVqJDAn4JhxdJVsAYncS12Xh8750zce/HgeIaFHCbVwpfFqGrR+6nKgpAIfRDNnHjW2+NCXIYZKonWHUBukEh3mze7KslMmcHdcYjnHIN1FVaLmXC92fBruTkvJEQ="
+  "state": "open",
+  "updated": "2026-11-29T15:05:08.715Z",
+  "url": "https://very-bug-influenced-wheels.trycloudflare.com/present.html?deck=live&follow=1&key=0zZs6QvEhSO0Yw0e7YWuWQ98i7aF0SMW"
 }
